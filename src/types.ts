@@ -50,7 +50,7 @@ export const GALLERY_CATEGORIES = [
   'General',
   'Past Events',
   'Cultural Programme',
-  'Bhandar (Holy Feast)',
+  'Bhandara (Holy Feast)',
   'Venue & Grounds',
   'Publicity and Outreach'
 ] as const;

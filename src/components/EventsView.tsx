@@ -352,11 +352,13 @@ Joyguru!
           <div className="flex items-center justify-between border-b border-stone-200 dark:border-stone-800 pb-3">
             <h2 className="text-xl font-serif-cinzel font-bold text-stone-900 dark:text-stone-100 flex items-center gap-2">
               <Clock className="w-5 h-5 text-amber-600" />
-              <span>Order of Solemn & Cultural Observances</span>
+              <span>Events</span>
             </h2>
+            {/*
             <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300">
               12 Sacred Sessions
             </span>
+            */}
           </div>
 
           <div className="grid grid-cols-1 gap-3 sm:gap-4">

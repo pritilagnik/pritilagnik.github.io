@@ -527,7 +527,7 @@ const LEGACY_GALLERY_CATEGORIES: Record<string, GalleryCategory> = {
   Rituals: 'General',
   Seva: 'Publicity and Outreach',
   'Past Gatherings': 'Past Events',
-  Prasadam: 'Bhandar (Holy Feast)',
+  Prasadam: 'Bhandara (Holy Feast)',
   Cultural: 'Cultural Programme',
   Venue: 'Venue & Grounds'
 };

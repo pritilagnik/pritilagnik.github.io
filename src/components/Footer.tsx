@@ -168,7 +168,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onSelectAboutSubTab
           {/* About Sub-Sections */}
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider text-amber-400 font-serif-cinzel mb-4">
-              Committees & Seva
+              Committees
             </h4>
             <ul className="space-y-2 text-xs">
               <li>
@@ -192,31 +192,17 @@ export const Footer: React.FC<FooterProps> = ({ onSelectTab, onSelectAboutSubTab
                   onClick={() => handleAboutSub('teams')}
                   className="hover:text-amber-400 transition-colors"
                 >
-                  Volunteers & Seva Units
+                  Volunteers Committees
                 </button>
               </li>
+              
+              
               <li>
                 <button
                   onClick={() => handleAboutSub('teams')}
                   className="hover:text-amber-400 transition-colors"
                 >
-                  Maha Annadan Kitchen Seva
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => handleAboutSub('teams')}
-                  className="hover:text-amber-400 transition-colors"
-                >
-                  Shanti Sena & Traffic Control
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => handleAboutSub('teams')}
-                  className="hover:text-amber-400 transition-colors"
-                >
-                  Arogya Medical Camp
+                  Free Medical Camp
                 </button>
               </li>
               <li>

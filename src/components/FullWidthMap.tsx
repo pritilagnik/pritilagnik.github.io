@@ -6,11 +6,13 @@ export const FullWidthMap: React.FC = () => {
   const [activeVenuePoint, setActiveVenuePoint] = useState<string>('mandap');
 
   const venuePins = [
-    { id: 'mandap', name: 'Central Mandap & Main Sanctum', info: 'Dotma HS Grounds, Central Stage & Prayer Pandal' },
-    { id: 'annadan', name: 'Maha Annadan (Langar) Pavilion', info: 'North Field, 80,000+ meals capacity daily' },
-    { id: 'niwas', name: 'Yatri Niwas & Pilgrim Dorms', info: 'East Wing, 2,500 bedding capacity & reception' },
-    { id: 'medical', name: 'Arogya Medical Bay & Ambulance', info: 'Gate 2 corridor connected to Circle Road' },
-    { id: 'parking', name: 'Designated Bus & Car Parking', info: 'Dotma Bypass Field, 1,000+ vehicle capacity' }
+    { id: 'mandap', name: 'Sri Mandir', info: 'Utsav Ground' },
+    { id: 'bhandara', name: 'Bhandara (Holy Feast) Pandal', info: 'Utsav Ground, 10,000+ servings capacity daily' },
+    { id: 'niwas', name: 'Accommodation Facility', info: '70 Pilgrims can stay here' },
+    { id: 'medical', name: 'Free Medical Camp', info: 'Inside Utsav Ground' },
+    { id: 'parking', name: 'Designated Bus & Car Parking', info: 'Dotma Bypass Field, 1,000+ vehicle capacity' },
+    { id: 'sanmilan', name: 'Satsang Sanmilan (Community Gathering)', info: 'Utsav Ground' },
+    { id: 'openstage', name: 'Open Stage for Cultural Activities', info: 'Utsav Ground' }
   ];
 
   const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
